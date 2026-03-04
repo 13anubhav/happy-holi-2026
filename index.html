@@ -1,0 +1,267 @@
+<!-- 
+ Hello stranger,
+
+ How you doing ?
+
+ I am Anubhav, a web developer from India.
+
+ I have created this website for Holi Celebration 2026.
+
+ ###  ####  #####  ###  ##### ##### ####        ####  #   # 
+#     #   # #     #   #   #   #     #   #       #   #  # #  
+#     ####  ####  #####   #   ####  #   #       ####    #   
+#     #  #  #     #   #   #   #     #   #       #   #   #   
+ ###  #   # ##### #   #   #   ##### ####        ####    #   
+
+
+ ###  #   # #   # ####  #   #  ###  #   # 
+#   # ##  # #   # #   # #   # #   # #   # 
+##### # # # #   # ####  ##### ##### #   # 
+#   # #  ## #   # #   # #   # #   #  # #  
+#   # #   #  ###  ####  #   # #   #   #   
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Happy Holi 2026 🎨 – Festival of Colors</title>
+    <meta name="title" content="Happy Holi 2026 🎨 – Festival of Colors">
+    <meta name="description"
+        content="Celebrate Holi 2026 with a vibrant splash of colors! Play the Balloon Blast game, spin the color wheel, and create personalized Holi greetings.">
+    <meta name="theme-color" content="#FF3CAC">
+    <link rel="canonical" href="https://13anubhav.github.io/happy-holi-2026/">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://13anubhav.github.io/happy-holi-2026/">
+    <meta property="og:title" content="Happy Holi 2026 🎨 – Festival of Colors Surprise">
+    <meta property="og:description"
+        content="Celebrate Holi 2026 with a vibrant splash of colors! Play the Balloon Blast game, spin the color wheel, and create personalized Holi greetings.">
+    <meta property="og:image" content="https://13anubhav.github.io/happy-holi-2026/anubhav-holi-2026-img.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Happy Holi 2026 Celebration">
+
+    <!-- Twitter (X) Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://13anubhav.github.io/happy-holi-2026/">
+    <meta name="twitter:title" content="Happy Holi 2026 🎨 – Festival of Colors">
+    <meta name="twitter:description"
+        content="Celebrate Holi 2026 with a vibrant splash of colors! Play the Balloon Blast game, spin the color wheel, and create personalized Holi greetings.">
+    <meta name="twitter:image" content="https://13anubhav.github.io/happy-holi-2026/anubhav-holi-2026-img.jpg">
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="anubhav-holi-2026-img.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://13anubhav.github.io/happy-holi-2026/anubhav-holi-2026-img.jpg">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="nav">
+        <div class="nav-logo">Holi 2026</div>
+        <div id="nav-toggle" onclick="toggleNav()">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#hero" class="nav-link active" onclick="closeNav()">Home</a>
+            <a href="#paint-section" class="nav-link" onclick="closeNav()">Wall</a>
+            <a href="#game-section" class="nav-link" onclick="closeNav()">Blast</a>
+            <a href="#wheel-section" class="nav-link" onclick="closeNav()">Wheel</a>
+            <a href="#card-section" class="nav-link" onclick="closeNav()">Wishes</a>
+            <a href="#rain-section" class="nav-link" onclick="closeNav()">Rain</a>
+            <a href="#quiz-section" class="nav-link" onclick="closeNav()">Trivia</a>
+            <a href="#rangoli-section" class="nav-link" onclick="closeNav()">Rangoli</a>
+        </div>
+    </nav>
+    <div id="cur"></div>
+    <div id="cur-ring"></div>
+    <div id="toast"></div>
+    <button id="music-btn">🎵</button>
+    <audio id="bg-music" src="Holi.mp3" loop></audio>
+
+    <canvas id="bg-canvas"></canvas>
+    <canvas id="fw-canvas"></canvas>
+    <canvas id="paint-canvas"></canvas>
+
+    <div id="app">
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="f-ball"
+                style="width:70px;height:70px;background:radial-gradient(#FF6B35,#FF3CAC);top:12%;left:7%;animation-duration:6s;opacity:.7">
+            </div>
+            <div class="f-ball"
+                style="width:45px;height:45px;background:radial-gradient(#00E5FF,#784BA0);top:20%;right:10%;animation-duration:5s;animation-delay:.8s;opacity:.7">
+            </div>
+            <div class="f-ball"
+                style="width:90px;height:90px;background:radial-gradient(#FFD700,#FF6B35);top:68%;left:4%;animation-duration:7s;animation-delay:.4s;opacity:.5">
+            </div>
+            <div class="f-ball"
+                style="width:55px;height:55px;background:radial-gradient(#00D084,#00E5FF);top:75%;right:7%;animation-duration:5.5s;animation-delay:1.2s;opacity:.7">
+            </div>
+            <div class="hero-image-wrap">
+                <img src="anubhav-holi-2026-img.jpg" alt="Anubhav Holi" class="hero-personal-img">
+            </div>
+            <div class="hero-eyebrow">✨ Festival of Colors 2026</div>
+            <h1 class="hero-title">
+                <span class="t1">Happy</span><br>
+                <span class="t2">Holi!</span>
+            </h1>
+            <p class="hero-sub">Let the <em>colors of joy</em> paint your world —<br>click, touch, and play to
+                celebrate!</p>
+            <button id="throw-btn" onclick="bigThrow(event)">🎨 Throw Colors!</button>
+            <div id="meter-wrap">
+                <div id="meter-label">Color Power</div>
+                <div id="meter-bar">
+                    <div id="meter-fill"></div>
+                </div>
+                <div id="meter-count">0 throws</div>
+            </div>
+        </section>
+
+        <!-- PAINT WALL -->
+        <section id="paint-section" class="section reveal">
+            <h2 class="sec-title">🖌️ Holi Paint Wall</h2>
+            <p
+                style="text-align:center;color:rgba(255,255,255,.4);margin-bottom:28px;font-size:.9rem;letter-spacing:1px">
+                DRAW
+                WITH YOUR FINGERS OR MOUSE</p>
+            <div id="paint-wall-wrap">
+                <canvas id="paint-wall"></canvas>
+                <div id="wall-tools">
+                    <div class="color-swatch active" style="background:#FF3CAC" data-color="#FF3CAC"></div>
+                    <div class="color-swatch" style="background:#FF6B35" data-color="#FF6B35"></div>
+                    <div class="color-swatch" style="background:#FFD700" data-color="#FFD700"></div>
+                    <div class="color-swatch" style="background:#00D084" data-color="#00D084"></div>
+                    <div class="color-swatch" style="background:#00E5FF" data-color="#00E5FF"></div>
+                    <div class="color-swatch" style="background:#784BA0" data-color="#784BA0"></div>
+                    <div class="color-swatch" style="background:#FF2D55" data-color="#FF2D55"></div>
+                    <input class="brush-size" type="range" id="brush-size" min="4" max="60" value="20">
+                    <button class="wall-action" onclick="clearWall()">🗑 Clear</button>
+                    <button class="wall-action" onclick="saveWall()">💾 Save</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOLI BALLOON BLAST GAME -->
+        <section id="game-section" class="section reveal">
+            <h2 class="sec-title">🎈 Holi Balloon Blast</h2>
+            <div id="game-stats">
+                <div><span id="game-score">0</span> <span class="game-val">Score</span></div>
+                <div><span id="game-combo">1x</span> <span class="game-val">Combo</span></div>
+            </div>
+            <p style="color:rgba(255,255,255,.3);margin-bottom:20px;font-size:.8rem;letter-spacing:2px">BURST BALLONS
+                FOR A
+                DOPAMINE HIT!</p>
+            <div id="game-canvas-wrap">
+                <canvas id="game-canvas"></canvas>
+            </div>
+        </section>
+
+        <!-- SPIN WHEEL -->
+        <section id="wheel-section" class="section reveal">
+            <h2 class="sec-title">🎡 Spin the Color Wheel</h2>
+            <p style="color:rgba(255,255,255,.4);margin-bottom:36px;font-size:.9rem;letter-spacing:1px">FIND YOUR HOLI
+                COLOR
+                FOR THE DAY!</p>
+            <div id="wheel-wrap">
+                <div id="wheel-needle"></div>
+                <canvas id="color-wheel" width="300" height="300"></canvas>
+            </div>
+            <br>
+            <button id="spin-btn" onclick="spinWheel()">🎰 Spin!</button>
+            <div id="wheel-result"></div>
+        </section>
+
+        <!-- GREETING CARD -->
+        <section id="card-section" class="section reveal">
+            <h2 class="sec-title">💌 Personalized Holi Wish</h2>
+            <p style="color:rgba(255,255,255,.4);margin-bottom:32px;font-size:.9rem;letter-spacing:1px">CREATE A MAGICAL
+                GREETING CARD FOR SOMEONE SPECIAL</p>
+            <input id="name-input" type="text" placeholder="Enter your friend's name…" maxlength="24"><br>
+            <button id="gen-card-btn" onclick="genCard()">✨ Create Card</button>
+            <div id="greeting-output">
+                <div id="greeting-card">
+                    <div class="gc-bg" id="gc-bg"></div>
+                    <div class="gc-content">
+                        <h2 id="gc-name"></h2>
+                        <p id="gc-msg"></p>
+                        <p style="margin-top:20px;font-size:2rem" id="gc-emojis"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EMOJI RAIN -->
+        <section id="rain-section" class="section reveal" style="text-align:center;padding:60px 20px">
+            <h2 class="sec-title">🌧️ Holi Emoji Rain</h2>
+            <p style="color:rgba(255,255,255,.4);margin-bottom:20px;font-size:.9rem;letter-spacing:1px">TAP THE BUTTON
+                AND
+                WATCH THE SKY CELEBRATE</p>
+            <button id="emoji-rain-btn" onclick="startEmojiRain()">🎊 Make it Rain!</button>
+        </section>
+
+        <!-- TRIVIA QUIZ -->
+        <section id="quiz-section" class="section reveal">
+            <h2 class="sec-title">🧠 Holi Trivia</h2>
+            <div id="quiz-box">
+                <div id="quiz-q">Loading…</div>
+                <div class="quiz-opts" id="quiz-opts"></div>
+                <div id="quiz-score"></div>
+                <button id="quiz-next" onclick="nextQ()">Next →</button>
+            </div>
+        </section>
+
+        <!-- RANGOLI -->
+        <section id="rangoli-section" class="section reveal" style="text-align:center">
+            <h2 class="sec-title">🌸 Rangoli Maker</h2>
+            <p style="color:rgba(255,255,255,.4);margin-bottom:28px;font-size:.9rem;letter-spacing:1px">PICK A PATTERN
+                AND
+                WATCH IT BLOOM</p>
+            <canvas id="rangoli-canvas" width="320" height="320"></canvas>
+            <div id="rangoli-controls">
+                <button class="r-btn active" onclick="setRangoli('lotus',this)">🌸 Lotus</button>
+                <button class="r-btn" onclick="setRangoli('star',this)">⭐ Star</button>
+                <button class="r-btn" onclick="setRangoli('spiral',this)">🌀 Spiral</button>
+                <button class="r-btn" onclick="setRangoli('mandala',this)">🔮 Mandala</button>
+            </div>
+        </section>
+
+        <!-- SHARE -->
+        <section id="share-section" class="section reveal">
+            <h2 class="sec-title">🎊 Spread the Joy</h2>
+            <div class="share-row">
+                <div class="share-card" onclick="doShare('whatsapp')"><span class="si">💬</span><span>WhatsApp</span>
+                </div>
+                <div class="share-card" onclick="doShare('twitter')"><span class="si">🐦</span><span>Twitter</span>
+                </div>
+                <div class="share-card" onclick="doShare('copy')"><span class="si">📋</span><span>Copy Link</span></div>
+                <div class="share-card" onclick="doShare('telegram')"><span class="si">✈️</span><span>Telegram</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-logo">Happy Holi! 🎨</div>
+            <p>Created with <span class="heartbeat">💓</span> by - <a
+                    href="https://www.linkedin.com/in/anubhav-chaudhary-4bba7918b/" target="_blank"
+                    class="footer-link">Anubhav</a></p>
+            <p style="margin-top:8px">रंग बरसे! Rang Barse!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

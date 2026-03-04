@@ -1,0 +1,48 @@
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Primary Meta Tags -->
+    <title>Happy Birthday Abhishek! 🎉</title>
+    <meta name="title" content="Happy Birthday Abhishek! 🎉">
+    <meta name="description"
+        content="A special birthday surprise for Abhishek! Join the celebration with a 3D cake, wishes, and a heartfelt message.">
+    <meta name="theme-color" content="#FF4D8D">
+    <link rel="canonical" href="https://13anubhav.github.io/happy-birthday-abhishek-2026/">
+
+    <!-- Open Graph / Facebook / WhatsApp / Telegram / Discord -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://13anubhav.github.io/happy-birthday-abhishek-2026/">
+    <meta property="og:title" content="Happy Birthday Abhishek! 🎉">
+    <meta property="og:description"
+        content="A special birthday surprise for Abhishek! Join the celebration with a 3D cake, wishes, and a heartfelt message.">
+    <meta property="og:image" content="https://13anubhav.github.io/happy-birthday-abhishek-2026/abhishek-img.jpg">
+    <meta property="og:image:secure_url"
+        content="https://13anubhav.github.io/happy-birthday-abhishek-2026/abhishek-img.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Happy Birthday Abhishek Birthday Surprise">
+    <meta property="og:site_name" content="Abhishek's Birthday Surprise">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter (X) Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://13anubhav.github.io/happy-birthday-abhishek-2026/">
+    <meta name="twitter:title" content="Happy Birthday Abhishek! 🎉">
+    <meta name="twitter:description"
+        content="A special birthday surprise for Abhishek! Join the celebration with a 3D cake, wishes, and a heartfelt message.">
+    <meta name="twitter:image" content="https://13anubhav.github.io/happy-birthday-abhishek-2026/abhishek-img.jpg">
+    <meta name="twitter:image:alt" content="Happy Birthday Abhishek Birthday Surprise">
+
+    <!-- LinkedIn Specifics -->
+    <meta name="author" content="Anubhav">
+
+    <!-- Fonts & CSS -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="abhishek-img.jpg" type="image/x-icon">
+    <link rel="apple-touch-icon" href="https://13anubhav.github.io/happy-birthday-abhishek-2026/abhishek-img.jpg">
